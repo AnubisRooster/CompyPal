@@ -1,7 +1,7 @@
-# Graph Report - CompyPal  (2026-11-23)
+# Graph Report - CompyPal  (2026-11-30)
 
 ## Corpus Check
-- 74 files · ~122,830 words
+- 74 files · ~122,823 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 6 file(s) not represented in the graph (top: .plist 2, (none) 1, .jsonl 1)
 
